@@ -1,6 +1,6 @@
 <div align="center">
   
-# Annyeong(Hi)! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
+# Hello! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
   
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%23D2C3E4&vCenter=true&width=551&lines=Welcome+to+the+space!!;Hope+you+are+having+a+good+day.+;Let's+take+things+slow+and+enjoy+where+we+are.)](https://git.io/typing-svg)
  
@@ -13,16 +13,18 @@
 <h1 align="center">About me:</h1>
 <p align="center">
 <h4>
-    I am a computer science undergraduate from India. Currently working as a software engineer. <br> If I'm not working on my small little projects or doing the daily Leetcode stuff, you will find me crying over my K-dramas, reading fiction and finding random BnBs from opposite part of the world.
+    Analytical and detail-oriented expertise in SQL, Power BI, and Python, specializing in transforming raw data into
+actionable insights. Skilled in data cleaning, visualization, and reporting to drive data-informed decision-making.
+Intermediate proficiency in Power BI and for data manipulation and analysis.
 </div>
    
 </p>
 </hr>
 
 <h3> Learning :</h3>
-:hamster: Data Structures & Algorithms
+:hamster: PowerBI
 
-:cat: React
+:cat: SQL
 
 
 
