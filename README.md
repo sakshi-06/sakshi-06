@@ -13,16 +13,16 @@
 <h1 align="center">About me:</h1>
 <p align="center">
 <h4>
-    I am a computer science undergraduate from India. Currently working as a software engineer. <br> If I'm not working on my small little projects or doing the daily Leetcode stuff, you will find me crying over my K-dramas, reading fiction and finding random BnBs from opposite part of the world.
+    Currently working @salesforce as a software developer. <br> If I'm not working on my small little projects, you will find me running, reading fiction and finding random BnBs from opposite part of the world.
 </div>
    
 </p>
 </hr>
 
 <h3> Learning :</h3>
-:hamster: Data Structures & Algorithms
+:hamster: How to build AI agents
 
-:cat: React
+:cat: Distributed Systems
 
 
 
@@ -40,7 +40,7 @@
 <hr>
 <h1 align="center">Connect with me:</h1>
 <p align="center">
-<B>Ping me if you want to collaborate on interesting ideas or just want to tell me how you differentiate between iced-coffee and cold brew!</B>
+<B>Ping me if you want to collaborate on interesting ideas!</B>
 <div align="center">
 <a href="https://twitter.com/saakshiiiee" target="blank"><img align="center" src="https://user-images.githubusercontent.com/56168294/155589013-cbe40877-dfd6-4f23-9371-096d0e31f51d.png" alt="sakshi" height="50" width="50" /></a> &nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/sakshi-kumari-06/" target="blank"><img align="center" src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="Sakshi" height="50" width="50" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
